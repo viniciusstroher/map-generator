@@ -1,0 +1,9 @@
+*.otbm
+*.png
+*.swp
+OTBM2JSON
+bundle.js
+*.xml
+node_modules/
+output/
+yarn.lock

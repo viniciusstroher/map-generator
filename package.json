@@ -1,0 +1,19 @@
+{
+  "name": "mapgen",
+  "version": "1.6.0",
+  "description": "Procedural OTBM terrain generator (OTMapGen + minimap PNG preview)",
+  "main": "index.js",
+  "scripts": {
+    "generate": "node index.js",
+    "generate:fast": "node index.js --width 128 --height 128 --no-caves",
+    "watch": "nodemon --exec 'node index.js --no-caves'"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "otbm2json": "^0.2.0",
+    "pngjs": "^7.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.4"
+  }
+}
